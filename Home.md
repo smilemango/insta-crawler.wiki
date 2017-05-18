@@ -21,3 +21,11 @@
     Content-Length: 51
     Cookie: mid=WRq09gAEAAF1Ypa2afCJ7qC1hDoy; s_network=""; rur=FRC; ig_vw=1920; ig_pr=1; csrftoken=6VEnDTMwKiX3g0vGVvBucJLJ9vaOmfku
     Connection: keep-alive
+
+## Response
+
+파라메터는 다음의 값을 보내준다.
+
+    username: "xxxx@xxxx.xxx"
+    password: "raw password"
+
