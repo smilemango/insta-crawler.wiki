@@ -62,3 +62,5 @@ JSON으로 응답이 온다.
     status:"ok"
 
 
+# 참고자료
+* CSRF : http://jays1204.github.io/web/node.js/2015/12/14/csrf.html
