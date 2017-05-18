@@ -1,5 +1,7 @@
 # 로그인 방법
 
+## Reqeust
+
 아래의 주소로 POST방식으로 콜한다.
 
     https://www.instagram.com/accounts/login/ajax/
