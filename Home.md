@@ -1,6 +1,37 @@
-# 로그인 방법
+# 첫페이지로 이동
 
-## Reqeust
+## Request
+
+    Host: www.instagram.com
+    User-Agent: Mozilla/5.0 (Windows NT 6.1; rv:53.0) Gecko/20100101 Firefox/53.0
+    Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+    Accept-Language: en-US,en;q=0.5
+    Accept-Encoding: gzip, deflate, br
+    Cookie: mid=WRq09gAEAAF1Ypa2afCJ7qC1hDoy; csrftoken=YcjyaUHcpq32A0AdsxKPxLn4tqY0tbR3
+    Connection: keep-alive
+    Upgrade-Insecure-Requests: 1
+
+## Response
+
+    Content-Type: text/html
+    X-Frame-Options: SAMEORIGIN
+    Cache-Control: private, no-cache, no-store, must-revalidate
+    Pragma: no-cache
+    Expires: Sat, 01 Jan 2000 00:00:00 GMT
+    Vary: Cookie, Accept-Language, Accept-Encoding
+    Content-Language: en
+    Date: Thu, 18 May 2017 06:21:28 GMT
+    Strict-Transport-Security: max-age=86400
+    Set-Cookie: sessionid=; expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0; Path=/; HttpOnly; Domain=instagram.com
+    rur=FRC; Path=/
+    csrftoken=YcjyaUHcpq32A0AdsxKPxLn4tqY0tbR3; expires=Thu, 17-May-2018 06:21:28 GMT; Max-Age=31449600; Path=/; Secure
+    Content-Length: 9162
+    X-Cache: MISS from 192.168.3.181
+    Connection: keep-alive
+
+# 로그인 요청
+
+## Request
 
 아래의 주소로 POST방식으로 콜한다.
 
