@@ -1,33 +1,41 @@
 # 첫페이지로 이동
 
+https://www.instagram.com/
+
 ## Request
 
-    Host: www.instagram.com
-    User-Agent: Mozilla/5.0 (Windows NT 6.1; rv:53.0) Gecko/20100101 Firefox/53.0
-    Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
-    Accept-Language: en-US,en;q=0.5
-    Accept-Encoding: gzip, deflate, br
-    Cookie: mid=WRq09gAEAAF1Ypa2afCJ7qC1hDoy; csrftoken=YcjyaUHcpq32A0AdsxKPxLn4tqY0tbR3
-    Connection: keep-alive
-    Upgrade-Insecure-Requests: 1
+    Accept:text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+    Accept-Encoding:gzip, deflate, sdch, br
+    Accept-Language:en-US,en;q=0.8,ko;q=0.6
+    Cache-Control:max-age=0
+    Connection:keep-alive
+    Cookie:ig_pr=1; ig_vw=699
+    Host:www.instagram.com
+    Upgrade-Insecure-Requests:1
+    User-Agent:Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.81 Safari/537.36
 
 ## Response
 
-    Content-Type: text/html
-    X-Frame-Options: SAMEORIGIN
-    Cache-Control: private, no-cache, no-store, must-revalidate
-    Pragma: no-cache
-    Expires: Sat, 01 Jan 2000 00:00:00 GMT
-    Vary: Cookie, Accept-Language, Accept-Encoding
-    Content-Language: en
-    Date: Thu, 18 May 2017 06:21:28 GMT
-    Strict-Transport-Security: max-age=86400
-    Set-Cookie: sessionid=; expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0; Path=/; HttpOnly; Domain=instagram.com
-    rur=FRC; Path=/
-    csrftoken=YcjyaUHcpq32A0AdsxKPxLn4tqY0tbR3; expires=Thu, 17-May-2018 06:21:28 GMT; Max-Age=31449600; Path=/; Secure
-    Content-Length: 9162
-    X-Cache: MISS from 192.168.3.181
-    Connection: keep-alive
+    Cache-Control:private, no-cache, no-store, must-revalidate
+    Connection:keep-alive
+    Content-Language:en
+    Content-Length:9162
+    Content-Type:text/html
+    Date:Thu, 18 May 2017 06:45:59 GMT
+    Expires:Sat, 01 Jan 2000 00:00:00 GMT
+    Pragma:no-cache
+    Set-Cookie:sessionid=; expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0; Path=/; HttpOnly; Domain=instagram.com
+    Set-Cookie:csrftoken=oE0US3Bfzl5NK9Xh6ue2KVVB68PkTcaP; expires=Thu, 17-May-2018 06:45:59 GMT; Max-Age=31449600; Path=/; Secure
+    Set-Cookie:mid=WR1DJwAEAAGtmF8HW9Z9ngXkOV0J; expires=Wed, 13-May-2037 06:45:59 GMT; Max-Age=630720000; Path=/
+    Set-Cookie:rur=FRC; Path=/
+    Strict-Transport-Security:max-age=86400
+    Vary:Cookie, Accept-Language, Accept-Encoding
+    X-Cache:MISS from 192.168.3.181
+    X-Frame-Options:SAMEORIGIN
+
+## Body
+
+첫페이지의 소스
 
 # 로그인 요청
 
