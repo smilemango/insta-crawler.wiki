@@ -45,12 +45,13 @@
     Strict-Transport-Security: max-age=86400
     Set-Cookie: target=""; expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0; Path=/
     csrftoken=lX8b8LTdVpwKbmVFX8TIvI8cT2zSfSq0; expires=Thu, 17-May-2018 04:19:34 GMT; Max-Age=31449600; Path=/; Secure
-rur=FRC; Path=/
-ds_user_id=5470068000; expires=Wed, 16-Aug-2017 04:19:34 GMT; Max-Age=7776000; Path=/
-sessionid=IGSCe1cd587d6938ded02ef2be813a7d570c1fb3733bafe1ba060094bf291e5544bd%3AsxBBkK5lg2T3OU22xTXdjYWd8iIAevyH%3A%7B%22_auth_user_id%22%3A5470068000%2C%22_auth_user_backend%22%3A%22accounts.backends.CaseInsensitiveModelBackend%22%2C%22_auth_user_hash%22%3A%22%22%2C%22_token_ver%22%3A2%2C%22_token%22%3A%225470068000%3AEZhc8LvjOLgNcTtA4umDaVF38wpEqeEP%3A7834c102e10f7e4a09d4fb796908acd9b14fd653c6cd9a27643e78dcc08ffcb6%22%2C%22_platform%22%3A4%2C%22last_refreshed%22%3A1495081174.8066046238%7D; expires=Wed, 16-Aug-2017 04:19:34 GMT; HttpOnly; Max-Age=7776000; Path=/; Secure
+    rur=FRC; Path=/
+    ds_user_id=5470068000; expires=Wed, 16-Aug-2017 04:19:34 GMT; Max-Age=7776000; Path=/
+    sessionid=IGSCe1cd587d6938ded02ef2be813a7d570c1fb3733bafe1ba060094bf291e5544bd%3AsxBBkK5lg2T3OU22xTXdjYWd8iIAevyH%3A%7B%22_auth_user_id%22%3A5470068000%2C%22_auth_user_backend%22%3A%22accounts.backends.CaseInsensitiveModelBackend%22%2C%22_auth_user_hash%22%3A%22%22%2C%22_token_ver%22%3A2%2C%22_token%22%3A%225470068000%3AEZhc8LvjOLgNcTtA4umDaVF38wpEqeEP%3A7834c102e10f7e4a09d4fb796908acd9b14fd653c6cd9a27643e78dcc08ffcb6%22%2C%22_platform%22%3A4%2C%22last_refreshed%22%3A1495081174.8066046238%7D; expires=Wed, 16-Aug-2017 04:19:34 GMT; HttpOnly; Max-Age=7776000; Path=/; Secure
     Content-Length: 53
     X-Cache: MISS from 192.168.3.181
     Connection: keep-alive
+
 
 ### Body
 
