@@ -1,10 +1,11 @@
-Welcome to the insta-crawler wiki!
 # 로그인 방법
 
 아래의 주소로 POST방식으로 콜한다.
+
     https://www.instagram.com/accounts/login/ajax/
 
 헤더는 다음의 내용으로 전달한다.
+
     Host: www.instagram.com
     User-Agent: Mozilla/5.0 (Windows NT 6.1; rv:53.0) Gecko/20100101 Firefox/53.0
     Accept: */*
