@@ -494,3 +494,9 @@
     window._sharedData["entry_data"]["ProfilePage"][0]["user"]["profile_pic_url"] #
     window._sharedData["entry_data"]["ProfilePage"][0]["user"]["profile_pic_url_hd"] #
 
+
+### 사용자 게시물 구하기
+
+아래 노드 이하의 데이터에 게시물 정보가 있다.(나중에 다시 보기...)
+
+    window._sharedData["entry_data"]["ProfilePage"][0]["user"]["media"]
